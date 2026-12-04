@@ -1,0 +1,14 @@
+{"name":"Saint Barthélemy","slug":"saint-barthelemy","n":1,"l1":[
+{"k":"T","v":1}
+],"l2":[
+{"k":"T2b","v":1}
+],"tree":[
+{"id":8417,"name":"T2b36","label":"T2b36","shown":"T2b36","age":{"mean":-542,"oldest":-896,"youngest":-211},"n":1,"depth":0}
+],"cum":[
+[665,1],
+[680,1],
+[685,1],
+[689,1]
+],"cumN":850,"terminal":[
+["T2b36",1]
+]}

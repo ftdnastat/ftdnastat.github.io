@@ -1,0 +1,13 @@
+{"name":"Russia (Republic of Tuva)","slug":"russia-tuva","n":1,"l1":[
+{"k":"C","v":1}
+],"l2":[
+{"k":"C-M217","v":1}
+],"tree":[
+{"id":2494,"name":"C-M407","label":"C2-M407","shown":"C2-M407","age":{"mean":-2307,"oldest":-3191,"youngest":-1568},"n":1,"depth":0}
+],"cum":[
+[3,1],
+[4,1],
+[7,1]
+],"cumN":175,"terminal":[
+["C-F10378",1]
+]}
