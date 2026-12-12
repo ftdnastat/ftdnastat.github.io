@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>About the data: sources and method · ftdnastat</title>
+<meta name="description" content="Sources, method and caveats of FTDNA haplogroup statistics by country.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f4f6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14181d">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" href="/en/feed.xml">
+<link rel="canonical" href="https://ftdnastat.github.io/en/about/">
+<link rel="alternate" hreflang="ru" href="https://ftdnastat.github.io/ru/about/">
+<link rel="alternate" hreflang="en" href="https://ftdnastat.github.io/en/about/">
+<link rel="alternate" hreflang="x-default" href="https://ftdnastat.github.io/en/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ftdnastat">
+<meta property="og:title" content="About the data: sources and method">
+<meta property="og:description" content="Sources, method and caveats of FTDNA haplogroup statistics by country.">
+<meta property="og:url" content="https://ftdnastat.github.io/en/about/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:image" content="https://ftdnastat.github.io/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ftdnastat — FTDNA haplogroup statistics by country and region: stacked bars of Y-DNA macro-haplogroups for Dagestan, Turkey, Ireland and Finland">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About the data: sources and method">
+<meta name="twitter:description" content="Sources, method and caveats of FTDNA haplogroup statistics by country.">
+<meta name="twitter:image" content="https://ftdnastat.github.io/assets/og-en.png">
+<script>(function(d){d.documentElement.classList.add("js");function set(t,b,o){t.classList.toggle("open",o);b.setAttribute("aria-expanded",String(o))}d.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".menu-btn");if(b){var t=b.closest(".top");set(t,b,!t.classList.contains("open"))}});d.addEventListener("keydown",function(e){var t=d.querySelector(".top.open");if(e.key==="Escape"&&t&&t.contains(e.target)&&!e.target.closest(".search")){var b=t.querySelector(".menu-btn");set(t,b,false);b.focus()}})})(document)</script>
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/data/*","/assets/*","/search/*","/*.json","/*.xml","/*.png","/*.webmanifest","/*/c/*/ancient/","/*/countries/","/*/culture/","/*/culture/compare/","/*/culture/compare/*","/*/y/","/*/mt/"]}}]},"eagerness":"moderate"}]}</script>
+<script src="/assets/site.js?v=5" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"FamilyTreeDNA haplogroups by country and people","dateModified":"2026-12-10","description":"Sources, method and caveats of FTDNA haplogroup statistics by country.","url":"https://ftdnastat.github.io/en/about/","inLanguage":"en","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","publisher":{"@type":"Organization","name":"ftdnastat","url":"https://ftdnastat.github.io/en/"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://ftdnastat.github.io/data/branches.json"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://ftdnastat.github.io/data/compare-index.json"}]}</script>
+<script src="/assets/eqearth.js" defer></script>
+<script src="/assets/branch-map.js?v=2" defer></script>
+<noscript>
+<style>.bmap{display:none}</style>
+</noscript>
+</head>
+<body data-lang="en">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap topin">
+<a class="brand" href="/en/">ftdnastat</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Sections"><a href="/en/y/">Y-DNA</a><a href="/en/mt/">mtDNA</a><a href="/en/clade/">Branches</a><a href="/en/countries/">Countries</a><a href="/en/map/">Map</a><a href="/en/findings/">Findings</a><a href="/en/changes/">Changes</a><a href="/en/ethnic/">Peoples</a><a href="/en/culture/">Ancient DNA</a><a href="/en/compare/">Compare</a><a href="/en/y-snp/">Branch from SNPs</a><a href="/en/mt-fasta/">Branch from FASTA or HVR</a><a href="/en/pairs/">Pairs</a><a href="/en/about/" aria-current="page">About</a></nav>
+<form class="search" action="/en/countries/" role="search"><input type="search" id="q" name="q" role="combobox" aria-autocomplete="list" placeholder="Country, region or SNP" aria-label="Country, region or SNP" autocomplete="off" aria-controls="q-out" aria-expanded="false" data-loading="Searching…" data-none="Nothing found" data-all="All countries →" data-clades="Y branches" data-clades-mt="mt branches" data-cultures="Cultures" data-peoples="Peoples" data-samples="sample|samples" data-kits="kit|kits">
+<div id="q-out" class="q-out" role="region" aria-live="polite" aria-label="Search results" hidden></div>
+</form>
+<a class="lang" href="/ru/about/" lang="ru" hreflang="ru" data-lang-switch="ru">Русский</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<div class="head">
+<h1>About the data</h1>
+<p><a class="more" href="/en/about/how/">How the site works: sources, updates and calculations in detail →</a></p>
+</div>
+<div class="prose">
+<p>Where the data comes from: the public FamilyTreeDNA trees, Y-DNA Haplotree and mtDNA (mitochondrial DNA) Haplotree, and the FTDNA Discover service, which gives branch ages. Copies of the trees are downloaded weekly; after a check, the site is rebuilt from scratch.</p>
+<p>A kit is one FTDNA test, nearly always one person; the word is FTDNA's own name for a test. A sample is a YFull entry or ancient DNA; neither has an FTDNA kit. A branch is a node of the haplogroup tree with all its sub-branches; a branch page's heading calls it a haplogroup, as people usually search for it.</p>
+<p>A kit's country is the homeland of the earliest known ancestor on that line, and the FTDNA customer enters it themselves. It is not a place of residence and not a random sample of the population. The US, Britain and Scandinavia are over-represented, Africa and Asia are nearly empty, and some countries are skewed by diaspora. For example, on the maternal line Spain is roughly 18% Native American because Latin Americans report their colonial ancestors' country; Belarus and Lithuania are 15–20% Ashkenazi.</p>
+<p>Kits with no country, or marked Unknown Origin, are not counted: 61% of all Y-DNA kits and 73% of mtDNA kits. They contain more African lineages than kits with a country, so the world share of haplogroup L on this site is understated.</p>
+<p>One country is deliberately relabelled: “Italy (Aosta Valley)” is shown as Orstkhoy, a people closely related to the Chechens and Ingush who report this region because of a similar flag. Details on its page.</p>
+<p>Regions are counted separately from their country: “Russia (Republic of Dagestan)” is not part of “Russian Federation”, “Spain (Catalonia)” is not part of “Spain”. A region's page links to its country.</p>
+<p>A short name with no refinement (J-M172, H, I2) means the test did not reach the fine branches: on Y-DNA an STR test or an old SNP pack, on mtDNA an HVR test without a full read. In the major-branch list such kits are gathered under an asterisk: they sit on the branch but fall into none of its major sub-branches.</p>
+<p>A branch and its sub-branch never stand in one list as equals. Either it is a tree, where a branch includes all its sub-branches, or a list where every kit is counted once and the remainder on the branch itself is marked with an asterisk.</p>
+<p>Branch age is how many years ago the common ancestor of all its testers lived (TMRCA), as estimated by FTDNA Discover. We take the midpoint of the estimate and round it to a hundred years; above 10,000 years we round up to a whole thousand. mt branch ages come from FTDNA's Mitotree where the branch exists there.</p>
+<p>One set of thresholds for the whole site: countries under 50 kits are flagged as small and left out of the findings; similar countries are computed from 100 kits; a distinctive branch needs at least 10 kits.</p>
+<p>Where a branch is “most often” found is not decided by the bare share. A country must give at least 5 of the branch's kits, and countries are compared by the lower bound of the 95% Wilson interval, so a sample of a hundred and fifty kits does not beat a large one at an almost equal share. On the bars of country pages and in the country table of a branch page, shares of small samples (under 100 kits) are rounded to whole percent, and where a country has fewer than 5 of the branch's kits a count is shown: “1 of 52”.</p>
+<p><a href="/en/data/">Download the trees and SNP index</a></p>
+<details class="about-colors">
+<summary>Macro-haplogroup colours</summary>
+<p>Colour marks the macro-haplogroup, the haplogroup's first letter; rare ones are grey.</p>
+<p class="eyebrow kind">Y-DNA</p>
+<div class="legend"><span><i class="c1"></i>R</span><span><i class="c2"></i>I</span><span><i class="c3"></i>J</span><span><i class="c4"></i>E</span><span><i class="c5"></i>N</span><span><i class="c6"></i>G</span><span><i class="c7"></i>Q</span><span><i class="c8"></i>T</span><span><i class="c9"></i>O</span><span><i class="c10"></i>C</span><span><i class="c11"></i>L</span><span><i class="c12"></i>D</span><span><i class="c13"></i>A</span><span><i class="c14"></i>B</span><span><i class="c15"></i>H</span><span><i class="c16"></i>K</span><span><i class="c17"></i>F</span><span><i class="c18"></i>S</span><span><i class="c19"></i>M</span><span><i class="c20"></i>P</span><span><i class="c0"></i>other</span></div>
+<p class="eyebrow kind">mtDNA</p>
+<div class="legend"><span><i class="c1"></i>H</span><span><i class="c2"></i>U</span><span><i class="c3"></i>T</span><span><i class="c4"></i>J</span><span><i class="c5"></i>K</span><span><i class="c6"></i>V</span><span><i class="c7"></i>L</span><span><i class="c8"></i>I</span><span><i class="c9"></i>A</span><span><i class="c10"></i>B</span><span><i class="c11"></i>D</span><span><i class="c12"></i>HV</span><span><i class="c13"></i>C</span><span><i class="c14"></i>N</span><span><i class="c15"></i>M</span><span><i class="c16"></i>X</span><span><i class="c17"></i>F</span><span><i class="c18"></i>R</span><span><i class="c19"></i>W</span><span><i class="c20"></i>Z</span><span><i class="c0"></i>other</span></div>
+</details>
+<h2 id="population">Population <a class="anchor" href="#population" aria-label="Link to section “Population”">#</a></h2>
+<p>The “kits per 100,000 men” card on a country or region page divides the kits with a country by the male population: countries from the UN (World Population Prospects 2024, estimate for 2023), Russian regions from the 2021 census, other regions from Wikidata with their country's share of men. A region's kits also count towards its country here, since the country's population includes them; England, Scotland and Wales stand among the countries. It measures how well a country's branches are covered by tests, not the share of residents who tested: descendants of emigrants also name the ancestor's homeland, so countries of emigration rank higher than their own population would give. No card for entities under 50 kits or 50,000 people, nor for FTDNA samples without a territory of their own — First Nations, Druze, Cornish.</p>
+<figure class="cmap gmap bmap" id="bmap" aria-label="Map: Y-DNA kits per 100,000 men and the ancestors' places of geographic project members">
+<div class="gmap-tabs">
+<div class="tabs bmap-layers" role="group" aria-label="What the map shows"><button type="button" class="tab" data-layer="countries" aria-pressed="true">Kits per 100,000 men</button><button type="button" class="tab" data-layer="count" aria-pressed="false">Where ancestors lived</button></div>
+<div class="tabs" role="group" aria-label="Map zoom"><button type="button" class="tab" data-v="world" aria-pressed="true">World</button><button type="button" class="tab" data-v="europe" aria-pressed="false">Europe</button><button type="button" class="tab" data-v="caucasus" aria-pressed="false">Caucasus</button></div>
+</div>
+<div class="cmap-frame"></div>
+<figcaption class="cmap-cap dim" aria-live="polite">Colour is Y-DNA kits per 100,000 men. Hover over a country or tap it.</figcaption>
+<div class="legend cmap-legend gmap-legend bmap-legend"></div>
+<p class="dim bmap-note" hidden>Where the ancestors of FamilyTreeDNA geographic project members lived, from the Y-DNA maps as of 2026-11-20. 102,591 people in all. Cells of 1° with fewer than three members are left blank; they hold 1,919.</p>
+</figure>
+<script type="application/json" id="bmap-data">{"lang":"en","kind":"y","value":"rate","shares":{"united-states":19.14,"england":99.93,"ireland":871.61,"germany":42.24,"sweden":230.51,"scotland":539.7,"finland":383.45,"united-kingdom":28.93,"saudi-arabia":60.15,"poland":39.64,"france":20.44,"russian-federation":17.29,"italy":21.4,"norway":164.8,"ukraine":25.51,"spain":18.75,"switzerland":67.87,"mexico":3.66,"canada":8.8,"netherlands":25.84,"northern-ireland":321.68,"czech-republic":44.86,"turkey":5.89,"iraq":14.7,"wales":143.28,"hungary":41.46,"lithuania":139.32,"portugal":40.09,"denmark":55.44,"belarus":40.7,"kuwait":77.25,"russia-chechnya":228.73,"austria":24.3,"india":0.2,"greece":26.67,"yemen":8.14,"romania":11.72,"slovakia":36.56,"united-arab-emirates":20.3,"armenia":87.01,"china":0.15,"bulgaria":26.88,"puerto-rico":39.08,"brazil":0.71,"russia-dagestan":71.41,"belgium":14.7,"syrian-arab-republic":7.81,"iran":1.66,"bahrain":81.28,"croatia":29.06,"kazakhstan":7.66,"japan":0.87,"qatar":32.81,"palestinian-territory":26.08,"morocco":3.04,"australia":3.05,"slovenia":44.75,"georgia":42.89,"egypt":1.08,"latvia":52.53,"azerbaijan":12.32,"indonesia":0.44,"lebanon":24.23,"algeria":2.15,"philippines":0.72,"estonia":45.27,"libya":13.41,"oman":15.44,"serbia":10.91,"colombia":1.18,"south-africa":0.75,"bosnia-and-herzegovina":24.43,"sudan":1.68,"pakistan":0.33,"russia-adygea":186.86,"mongolia":26.51,"cuba":3.99,"ghana":2.51,"jordan":6.15,"jamaica":15.87,"korea":0.92,"israel":5.4,"albania":20.43,"russia-chuvashia":42.56,"moldova":13.67,"uzbekistan":1.55,"chile":1.68,"tunisia":4.18,"dominican-republic":3.12,"montenegro":70.52,"cameroon":1.74,"iceland":100.29,"macedonia":19.19,"argentina":0.58,"luxembourg":39.14,"peru":0.77,"new-zealand":5.95,"russia-mordovia":52.88,"afghanistan":0.83,"italy-sicily":5.18,"russia-ingushetia":48.51,"vietnam":0.26,"sri-lanka":1.35,"tajikistan":3.33,"nigeria":0.13,"ethiopia":0.11,"somalia":1.52,"russia-karelia":53.14,"malta":33.99,"russia-tatarstan":6.47,"france-alsace":8.21,"el-salvador":2.94,"belgium-flanders":2.96,"kosovo":11.12,"venezuela":0.49,"barbados":63.53,"russia-bashkortostan":5.38,"guatemala":0.86,"taiwan":0.82,"kenya":0.36,"ecuador":0.76,"cyprus":12.4,"kyrgyzstan":2.69,"spain-andalusia":1.89,"costa-rica":2.5,"portugal-azores":54.16,"trinidad-and-tobago":8.61,"bahamas":26.71,"panama":2.87,"russia-kabardino-balkaria":19.81,"honduras":0.93,"russia-karachay-cherkessia":36.61,"benin":1.26,"malaysia":0.34,"papua-new-guinea":1.48,"eritrea":3.45,"bangladesh":0.08,"senegal":0.67,"mali":0.49,"iraq-kurdistan":2.34,"russia-north-ossetia-alania":16.22},"edges":[1.35,5.89,20.43,44.75,871.61],"view":"world","geo":{"src":"/data/geo-all-y.json","layers":["count"]}}</script>
+<h2 id="yfull" data-old="yfull-data">YFull data <a class="anchor" href="#yfull" aria-label="Link to section “YFull data”">#</a></h2>
+<p>The second source is the public YFull trees (Y and mt), copy of 2 December 2026, refreshed monthly. YFull is a paid analysis of the full Y chromosome and the full mtDNA, so its customers are even more of enthusiasts and project members than FTDNA's. Saudi Arabia, for example, contributes more samples there than any other country.</p>
+<p>Comparisons with FTDNA use only YFull customers (samples with a YF number) and only living people. Ancient DNA and samples from scientific papers and the GenBank database are excluded, because FTDNA counts customers only. For mtDNA fewer than a third of YFull samples qualify, so maternal-line comparisons are thinner.</p>
+<p>The YFull and FTDNA trees branch differently and name branches after different mutations. To compare them, every YFull sample is placed on the FTDNA tree by mutations the two trees share: 87% of YFull branches find their FTDNA branch directly, the rest through the nearest branch above for which a match was found. Shares are then computed the same way as for FTDNA kits.</p>
+<p>Country and region on YFull, as on FTDNA, are given by the tested person. YFull regions are linked to FTDNA pages by hand: republics of Russia, Spanish autonomies (through provinces), regions of Italy, parts of the United Kingdom. Samples from a region that has its own FTDNA page are taken out of the country.</p>
+<p>Language on YFull is what the tested person named as their native language (ISO 639-3 code); FTDNA has no such field. Language is not the same as people or region: Chechens of Jordan are counted with Chechens of Chechnya, and “Arabic” spans every Arab country.</p>
+<h2 id="theytree">TheYtree <a class="anchor" href="#theytree" aria-label="Link to section “TheYtree”">#</a></h2>
+<p>A third age estimate for Y branches comes from the Chinese tree TheYtree (theytree.com), copy of 12 December 2026. It holds 43,033 samples, and the branches of haplogroup O are far better covered there than at FamilyTreeDNA and YFull. A branch of this site is matched to a TheYtree node by SNP, so the node name may differ. Its age and sample count appear on the branch page when the node holds more than 50 samples.</p>
+<h2 id="aadr" data-old="allen-ancient-dna-resource">Allen Ancient DNA Resource <a class="anchor" href="#aadr" aria-label="Link to section “Allen Ancient DNA Resource”">#</a></h2>
+<p>The <a href="https://doi.org/10.7910/DVN/FFIDCW" rel="noopener">Allen Ancient DNA Resource</a>, the open ancient genome database of David Reich's lab at Harvard (CC0 licence), supplements Discover's data on ancient samples. Version v66.p1, released 8 June 2026; copy of 15 November 2026: 17,629 ancient individuals, 9,022 with a known Y haplogroup. We matched 7,236 Discover records to AADR by country and sample ID, including verified alternative IDs. For 388 samples the find site comes from AADR, because Mitotree has none. For 6,082 samples the study name links to the paper: we link only when the country, the first author and the year agree. We added 1,166 men from AADR to the FTDNA tree using their Y haplogroups. When we identify the same person in Mitotree, we use the culture in that record. If individual records disagree, we leave the culture unknown. Without an individual record, we check Discover samples from the same group, then the AADR group name. Place and period alone do not qualify a group for our list. For finds in Russia added from AADR, we list the region if the coordinates fall within its borders on our map. A sample Discover already holds under another code (same paper, site, date and line) is not counted twice. The site checks for a new version every week.</p>
+<h2 id="volume" data-old="how-much-data">How much data <a class="anchor" href="#volume" aria-label="Link to section “How much data”">#</a></h2>
+<h3>FamilyTreeDNA: Y tree of 10 December 2026, mt tree of 6 December 2026</h3>
+<ul class="plain">
+<li>Y-DNA: 720,317 kits, every test from STR to Big Y. Big Y: 157,771 (22%); country given: 278,778 (39%). The tree has 112,382 nodes with 912,859 SNPs, 871,991 unique: one mutation can sit on several branches. 4,376 branches have a page.</li>
+<li>mtDNA: 511,770 kits, every test including HVR; 281,339 full sequences. Country given: 136,100 (27%). The tree has 5,469 nodes: 1,187 have a page of their own, the other 4,223 are rows on the page of the nearest branch. The same lists hold another 48,435 branches from Mitotree that the public tree lacks.</li>
+<li>Countries and regions: 289.</li>
+</ul>
+<h3>FTDNA Discover</h3>
+<ul class="plain">
+<li>Discover Y tree (version 2026.12.6, copy of 10 December 2026): 112,060 tree nodes, 106,428 of them with a known common-ancestor age; 168,878 Big Y-level samples, 16,762 ancient, 382 notable people.</li>
+<li>Discover's branch pages also count samples outside the public tree, mostly from academic studies: 731,732 modern samples at the root against 720,317 kits in the public FTDNA tree (copy of 2026-12-10; most in Italy (Sardinia), Thailand, China, Vietnam, Turkey).</li>
+<li>Mitotree (version 2026.11.16 (Beta Release 14), copy of 28 November 2026): 325,790 samples with a full sequence, 171,185 of them with a country; 27,344 ancient samples; ages went to the branches the public mt tree names as well: 5,130.</li>
+<li>Of the ancient samples the site uses those with a branch and a place: 12,724 samples by Y-DNA and 6,018 samples by mtDNA; archaeological cultures and ancient peoples: 528.</li>
+</ul>
+<h3>Maps of the FTDNA geographic projects: copy of 20 November 2026</h3>
+<ul class="plain">
+<li>99,197 people put a point by Y-DNA and 48,244 by mtDNA in 243 countries and regions of the site. A person in several projects counts once.</li>
+</ul>
+<h3>YFull: copy of 2 December 2026, trees YTree 14.07.00 and MTree 1.02.24218</h3>
+<ul class="plain">
+<li>Y-DNA: 59,350 samples, 51,183 (86%) of them with a country, 40,449 with a region, 14,152 with a people or language, 2,519 ancient; 43,998 tree nodes, 42,932 with an age.</li>
+<li>mtDNA: 104,575 samples, 66,779 (64%) of them with a country, 27,137 with a region, 9,845 with a people or language, 6,018 ancient; 28,176 tree nodes, 26,920 with an age.</li>
+<li>16,484 people with both tests; 169 peoples and languages; 334 world regions; 230 countries and regions matched to FTDNA.</li>
+</ul>
+<h3>TheYtree: copy of 12 December 2026</h3>
+<ul class="plain">
+<li>43,033 samples, 51,513 nodes in the tree; of the 4,376 Y branches of this site, 3,500 are matched to a TheYtree node and 882 show its age.</li>
+</ul>
+<h3>Y-tree nodes by haplogroup</h3>
+<p>A node belongs to the haplogroup its name starts with: R-M269 to R, A00 to A. Trunk nodes named by several letters (BT, CT, GHIJK) get a row of their own. <a href="https://www.theytree.com/api/v1/agent/meta">TheYtree: full node catalogue as of 11 December 2026, including the root and archaic lineages in the trunk row.</a></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Y-tree nodes by haplogroup">
+<table class="list letters"><caption class="sr-only">Y-tree nodes by haplogroup</caption>
+<thead>
+<tr>
+<th scope="col">Haplogroup</th>
+<th scope="col" class="num">FTDNA Public Tree</th>
+<th scope="col" class="num">FTDNA Discover</th>
+<th scope="col" class="num">YFull</th>
+<th scope="col" class="num">TheYtree</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">A</th>
+<td class="num">368</td>
+<td class="num">368</td>
+<td class="num">186</td>
+<td class="num">112</td>
+</tr>
+<tr>
+<th scope="row">B</th>
+<td class="num">355</td>
+<td class="num">355</td>
+<td class="num">172</td>
+<td class="num">164</td>
+</tr>
+<tr>
+<th scope="row">C</th>
+<td class="num">1,085</td>
+<td class="num">1,085</td>
+<td class="num">578</td>
+<td class="num">2,376</td>
+</tr>
+<tr>
+<th scope="row">D</th>
+<td class="num">209</td>
+<td class="num">208</td>
+<td class="num">137</td>
+<td class="num">462</td>
+</tr>
+<tr>
+<th scope="row">E</th>
+<td class="num">8,688</td>
+<td class="num">8,687</td>
+<td class="num">5,070</td>
+<td class="num">2,775</td>
+</tr>
+<tr>
+<th scope="row">F</th>
+<td class="num">40</td>
+<td class="num">40</td>
+<td class="num">7</td>
+<td class="num">64</td>
+</tr>
+<tr>
+<th scope="row">G</th>
+<td class="num">3,735</td>
+<td class="num">3,717</td>
+<td class="num">1,845</td>
+<td class="num">1,217</td>
+</tr>
+<tr>
+<th scope="row">H</th>
+<td class="num">490</td>
+<td class="num">489</td>
+<td class="num">302</td>
+<td class="num">216</td>
+</tr>
+<tr>
+<th scope="row">I</th>
+<td class="num">16,559</td>
+<td class="num">16,517</td>
+<td class="num">5,616</td>
+<td class="num">2,385</td>
+</tr>
+<tr>
+<th scope="row">J</th>
+<td class="num">16,256</td>
+<td class="num">16,222</td>
+<td class="num">10,777</td>
+<td class="num">7,547</td>
+</tr>
+<tr>
+<th scope="row">K</th>
+<td class="num">28</td>
+<td class="num">28</td>
+<td class="num">14</td>
+<td class="num">20</td>
+</tr>
+<tr>
+<th scope="row">L</th>
+<td class="num">942</td>
+<td class="num">934</td>
+<td class="num">598</td>
+<td class="num">565</td>
+</tr>
+<tr>
+<th scope="row">M</th>
+<td class="num">60</td>
+<td class="num">60</td>
+<td class="num">12</td>
+<td class="num">17</td>
+</tr>
+<tr>
+<th scope="row">N</th>
+<td class="num">5,030</td>
+<td class="num">5,027</td>
+<td class="num">1,510</td>
+<td class="num">1,943</td>
+</tr>
+<tr>
+<th scope="row">O</th>
+<td class="num">1,932</td>
+<td class="num">1,931</td>
+<td class="num">1,650</td>
+<td class="num">23,459</td>
+</tr>
+<tr>
+<th scope="row">P</th>
+<td class="num">26</td>
+<td class="num">26</td>
+<td class="num">7</td>
+<td class="num">24</td>
+</tr>
+<tr>
+<th scope="row">Q</th>
+<td class="num">1,726</td>
+<td class="num">1,720</td>
+<td class="num">746</td>
+<td class="num">1,194</td>
+</tr>
+<tr>
+<th scope="row">R</th>
+<td class="num">53,186</td>
+<td class="num">52,991</td>
+<td class="num">13,816</td>
+<td class="num">6,177</td>
+</tr>
+<tr>
+<th scope="row">S</th>
+<td class="num">93</td>
+<td class="num">93</td>
+<td class="num">12</td>
+<td class="num">15</td>
+</tr>
+<tr>
+<th scope="row">T</th>
+<td class="num">1,563</td>
+<td class="num">1,551</td>
+<td class="num">932</td>
+<td class="num">745</td>
+</tr>
+<tr>
+<th scope="row">Trunk</th>
+<td class="num">11</td>
+<td class="num">11</td>
+<td class="num">11</td>
+<td class="num">30</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<th scope="row">Total</th>
+<td class="num">112,382</td>
+<td class="num">112,060</td>
+<td class="num">43,998</td>
+<td class="num">51,507</td>
+</tr>
+</tfoot>
+</table>
+</div>
+<h2 id="predictor" data-old="the-ypredictor-tool">The ypredictor tool <a class="anchor" href="#predictor" aria-label="Link to section “The ypredictor tool”">#</a></h2>
+<p>Sister project <a href="https://ypredictor.github.io/?lang=en">ypredictor.github.io</a>: paste your FTDNA STR markers to get a predicted Y-tree branch and your closest matches. Match countries there link back to pages of this site.</p>
+<h2 id="predictor-accuracy" data-old="how-accurate-the-predictor-is">How accurate the predictor is <a class="anchor" href="#predictor-accuracy" aria-label="Link to section “How accurate the predictor is”">#</a></h2>
+<p>Before each release, we test ypredictor on the five clades it was tuned for. If the error rate exceeds the threshold, the release stops. For each clade, the figures show how often the predictor identified the correct line and how many samples received a prediction. Last checked on 10 December 2026.</p>
+<ul class="plain">
+<li><a href="/en/clade/j-z1842/"><b>J-Z1842</b></a>: lab results — 98.2% of 564 · including project maps — 97.3% of 742</li>
+<li><a href="/en/clade/j-m172/"><b>J-M172</b></a>: lab results — 97.3% of 1,752 · including project maps — 97.3% of 1,773</li>
+<li><a href="/en/clade/r-m269/"><b>R-M269</b></a>: lab results — 97.3% of 113 · including project maps — 95.7% of 117</li>
+<li><a href="/en/clade/r-m417/"><b>R-M417</b></a>: lab results — 91.1% of 90 · including project maps — 91.1% of 90</li>
+<li><a href="/en/clade/g-p15/"><b>G-P15</b></a>: lab results — 95.3% of 129 · including project maps — 95.4% of 131</li>
+</ul>
+<details class="note small">
+<summary>How we searched</summary>
+<p>For the first check, we use samples whose lab-confirmed branch lies at least 5 steps down the tree. The clade is already known. We exclude each sample from the vote in turn and predict its branch from the closest STR profiles. Relatives remain in the database, so accuracy may be lower for someone with no close matches. We count a prediction as correct if it matches the lab branch or falls above or below it on the same line.</p>
+<p>The second check also uses FTDNA geographic project maps. For samples absent from the maps, we use the lab result. For those on a map, we require a confirmed branch and keep a deeper lab result on the same line when available. Map confirmations can be shallow, so the two checks cover different samples.</p>
+</details>
+<p>The data is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>: take it, rework it, just credit ftdnastat.</p>
+</div>
+</main>
+<footer class="wrap foot">Data by FamilyTreeDNA, processing by ftdnastat. Y tree of 10 December 2026, built 2026-12-12. <a href="https://ypredictor.github.io/?lang=en">STR haplogroup predictor — ypredictor</a></footer>
+<script>window.ftdYmId=113127384;(function(){var done=false;function load(){if(done)return;done=true;(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");window.ym(113127384,"init",{trackLinks:true,accurateTrackBounce:true})}function arm(){["click","mousedown","mousemove","touchstart","scroll","keydown"].forEach(function(ev){window.addEventListener(ev,load,{passive:true,once:true})});function later(){setTimeout(load,5000)}if(document.readyState==="complete")later();else window.addEventListener("load",later,{once:true})}if(document.prerendering)document.addEventListener("prerenderingchange",arm,{once:true});else arm()})()</script>
+<noscript>
+<div><img class="ym" src="https://mc.yandex.ru/watch/113127384" alt=""></div>
+</noscript>
+</body>
+</html>

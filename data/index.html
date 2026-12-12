@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Деревья Y-ДНК и мтДНК · ftdnastat</title>
+<meta name="description" content="Скачайте ветви публичных деревьев FamilyTreeDNA, датировки Discover и YFull и индекс вариантов по ветвям.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f4f6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14181d">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" href="/ru/feed.xml">
+<link rel="canonical" href="https://ftdnastat.github.io/data/">
+<link rel="alternate" hreflang="en" href="https://ftdnastat.github.io/en/data/">
+<link rel="alternate" hreflang="ru" href="https://ftdnastat.github.io/data/">
+<link rel="alternate" hreflang="x-default" href="https://ftdnastat.github.io/en/data/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ftdnastat">
+<meta property="og:title" content="Деревья Y-ДНК и мтДНК">
+<meta property="og:description" content="Скачайте ветви публичных деревьев FamilyTreeDNA, датировки Discover и YFull и индекс вариантов по ветвям.">
+<meta property="og:url" content="https://ftdnastat.github.io/data/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://ftdnastat.github.io/assets/og/open-data-ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Деревья Y-ДНК и мтДНК. Число ветвей и записей в индексе вариантов.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Деревья Y-ДНК и мтДНК">
+<meta name="twitter:description" content="Скачайте ветви публичных деревьев FamilyTreeDNA, датировки Discover и YFull и индекс вариантов по ветвям.">
+<meta name="twitter:image" content="https://ftdnastat.github.io/assets/og/open-data-ru.png">
+<script>(function(d){d.documentElement.classList.add("js");function set(t,b,o){t.classList.toggle("open",o);b.setAttribute("aria-expanded",String(o))}d.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".menu-btn");if(b){var t=b.closest(".top");set(t,b,!t.classList.contains("open"))}});d.addEventListener("keydown",function(e){var t=d.querySelector(".top.open");if(e.key==="Escape"&&t&&t.contains(e.target)&&!e.target.closest(".search")){var b=t.querySelector(".menu-btn");set(t,b,false);b.focus()}})})(document)</script>
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/data/*","/assets/*","/search/*","/*.json","/*.xml","/*.png","/*.webmanifest","/*/c/*/ancient/","/*/countries/","/*/culture/","/*/culture/compare/","/*/culture/compare/*","/*/y/","/*/mt/"]}}]},"eagerness":"moderate"}]}</script>
+<script src="/assets/site.js?v=5" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Деревья Y-ДНК и мтДНК","description":"Скачайте ветви публичных деревьев FamilyTreeDNA, датировки Discover и YFull и индекс вариантов по ветвям.","dateModified":"2026-12-12","creator":{"@type":"Organization","name":"ftdnastat"},"version":"2026.12.12","url":"https://ftdnastat.github.io/data/","usageInfo":"https://ftdnastat.github.io/data/","isBasedOn":["https://www.familytreedna.com/public/y-dna-haplotree/","https://discover.familytreedna.com/","https://www.yfull.com/tree/"],"distribution":[{"@type":"DataDownload","name":"Все ветви Y-ДНК","contentUrl":"https://ftdnastat.github.io/data/latest/ydna_tree.json.gz","encodingFormat":"application/gzip","contentSize":"7469844 bytes"},{"@type":"DataDownload","name":"Все ветви мтДНК","contentUrl":"https://ftdnastat.github.io/data/latest/mtdna_tree.json.gz","encodingFormat":"application/gzip","contentSize":"352768 bytes"},{"@type":"DataDownload","name":"Варианты Y-ДНК и мтДНК","contentUrl":"https://ftdnastat.github.io/data/latest/snp_index.tsv.gz","encodingFormat":"application/gzip","contentSize":"10173649 bytes"}]}</script>
+</head>
+<body data-lang="ru">
+<a class="skip" href="#main">К содержимому</a>
+<header class="top">
+<div class="wrap topin">
+<a class="brand" href="/ru/">ftdnastat</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Меню</button>
+<nav class="nav" id="nav" aria-label="Разделы"><a href="/ru/y/">Y-ДНК</a><a href="/ru/mt/">мтДНК</a><a href="/ru/clade/">Ветки</a><a href="/ru/countries/">Страны</a><a href="/ru/map/">Карта</a><a href="/ru/findings/">Находки</a><a href="/ru/changes/">Динамика</a><a href="/ru/ethnic/">Народы</a><a href="/ru/culture/">Палео</a><a href="/ru/compare/">Сравнение</a><a href="/ru/y-snp/">Ветка по SNP</a><a href="/ru/mt-fasta/">Ветка по FASTA и HVR</a><a href="/ru/pairs/">Пары</a><a href="/ru/about/">О данных</a></nav>
+<form class="search" action="/ru/countries/" role="search"><input type="search" id="q" name="q" role="combobox" aria-autocomplete="list" placeholder="Страна, регион или SNP" aria-label="Страна, регион или SNP" autocomplete="off" aria-controls="q-out" aria-expanded="false" data-loading="Ищем…" data-none="Ничего не найдено" data-all="Все страны →" data-clades="Ветки Y" data-clades-mt="Ветки мт" data-cultures="Культуры" data-peoples="Народы" data-samples="образец|образца|образцов" data-kits="образец|образца|образцов">
+<div id="q-out" class="q-out" role="region" aria-live="polite" aria-label="Результаты поиска" hidden></div>
+</form>
+<a class="lang" href="/en/data/" lang="en" hreflang="en" data-lang-switch="en">English</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<div class="head">
+<h1>Деревья Y-ДНК и мтДНК</h1>
+<p>Скачайте ветви публичных деревьев FamilyTreeDNA, датировки Discover и YFull и индекс вариантов по ветвям.</p>
+</div>
+<div class="prose">
+<p>Дата сборки <time>2026-12-12</time> · <a href="/data/latest/datapackage.json">datapackage.json</a></p>
+<section>
+<h2 id="ydna-tree" data-old="все-ветви-y-днк">Все ветви Y-ДНК <a class="anchor" href="#ydna-tree" aria-label="Ссылка на раздел «Все ветви Y-ДНК»">#</a></h2>
+<p>В массиве JSON каждая запись описывает одну ветвь. Поле parent связывает её с родителем.</p>
+<p><a download href="/data/latest/ydna_tree.json.gz">ydna_tree.json.gz</a> · 7 469 844 байт</p>
+<p>SHA-256 <code class="data-hash">914588c330a53f308f619cd8b39dc99f3a575b2eaaca639cdb483a2d238c8131</code></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Поля файла ydna_tree.json.gz">
+<table class="list data-fields"><caption class="sr-only">Поля файла ydna_tree.json.gz</caption>
+<thead>
+<tr>
+<th scope="col">Поле</th>
+<th scope="col">Тип</th>
+<th scope="col">Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" data-l="Поле"><code>id</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">ID ветви FTDNA в этом дереве</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>parent</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">ID родителя, null у корня</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>name</code></th>
+<td data-l="Тип">string</td>
+<td data-l="Значение">Имя ветви FTDNA</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>children</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">ID дочерних ветвей</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>kits</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Число тестов на ветви, для мтДНК включая тесты HVR</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>bigY</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Число тестов Big Y на ветви</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>countries</code></th>
+<td data-l="Тип">object</td>
+<td data-l="Значение">Число тестов по странам, включая неизвестную страну. Для мтДНК учтены только полные последовательности.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>snps</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">Имена вариантов этой ветви</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>tmrca</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Календарный год, когда жил ближайший общий предок. Средняя оценка Discover. Годы до н. э. указаны со знаком минус.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>interval</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">Интервал TMRCA в Discover, от раннего календарного года к позднему</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>yf</code></th>
+<td data-l="Тип">string</td>
+<td data-l="Значение">Однозначно сопоставленная ветвь YFull</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>formed</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Когда ветвь отделилась от родительской по оценке YFull, лет до настоящего времени</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>yf_tmrca</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Возраст общего предка по YFull, лет до настоящего времени</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>formed_ci</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">95%-й интервал возраста образования по YFull, лет до настоящего времени, от большего значения к меньшему</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>yf_ci</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">95%-й интервал TMRCA по YFull, лет до настоящего времени, от большего значения к меньшему</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>formed_open</code></th>
+<td data-l="Тип">boolean</td>
+<td data-l="Значение">Если true, возраст по YFull больше числа в formed</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>tmrca_open</code></th>
+<td data-l="Тип">boolean</td>
+<td data-l="Значение">Если true, возраст по YFull больше числа в yf_tmrca</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2 id="mtdna-tree" data-old="все-ветви-мтднк">Все ветви мтДНК <a class="anchor" href="#mtdna-tree" aria-label="Ссылка на раздел «Все ветви мтДНК»">#</a></h2>
+<p>В массиве JSON каждая запись описывает одну ветвь. Поле parent связывает её с родителем.</p>
+<p><a download href="/data/latest/mtdna_tree.json.gz">mtdna_tree.json.gz</a> · 352 768 байт</p>
+<p>SHA-256 <code class="data-hash">d7dc3c2647b309f594d5835bb6cd931e7465f8c1baeb4a97712774f0d0801be1</code></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Поля файла mtdna_tree.json.gz">
+<table class="list data-fields"><caption class="sr-only">Поля файла mtdna_tree.json.gz</caption>
+<thead>
+<tr>
+<th scope="col">Поле</th>
+<th scope="col">Тип</th>
+<th scope="col">Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" data-l="Поле"><code>id</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">ID ветви FTDNA в этом дереве</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>parent</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">ID родителя, null у корня</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>name</code></th>
+<td data-l="Тип">string</td>
+<td data-l="Значение">Имя ветви FTDNA</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>children</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">ID дочерних ветвей</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>kits</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Число тестов на ветви, для мтДНК включая тесты HVR</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>countries</code></th>
+<td data-l="Тип">object</td>
+<td data-l="Значение">Число тестов по странам, включая неизвестную страну. Для мтДНК учтены только полные последовательности.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>snps</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">Имена вариантов этой ветви</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>tmrca</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Календарный год, когда жил ближайший общий предок. Средняя оценка Discover. Годы до н. э. указаны со знаком минус.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>interval</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">Интервал TMRCA в Discover, от раннего календарного года к позднему</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>yf</code></th>
+<td data-l="Тип">string</td>
+<td data-l="Значение">Однозначно сопоставленная ветвь YFull</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>formed</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Когда ветвь отделилась от родительской по оценке YFull, лет до настоящего времени</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>yf_tmrca</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Возраст общего предка по YFull, лет до настоящего времени</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>formed_ci</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">95%-й интервал возраста образования по YFull, лет до настоящего времени, от большего значения к меньшему</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>yf_ci</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">95%-й интервал TMRCA по YFull, лет до настоящего времени, от большего значения к меньшему</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>formed_open</code></th>
+<td data-l="Тип">boolean</td>
+<td data-l="Значение">Если true, возраст по YFull больше числа в formed</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>tmrca_open</code></th>
+<td data-l="Тип">boolean</td>
+<td data-l="Значение">Если true, возраст по YFull больше числа в yf_tmrca</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2 id="snp-index" data-old="варианты-y-днк-и-мтднк">Варианты Y-ДНК и мтДНК <a class="anchor" href="#snp-index" aria-label="Ссылка на раздел «Варианты Y-ДНК и мтДНК»">#</a></h2>
+<p>В TSV одна строка на вариант в ветви. Оценки возраста относятся к ветви. В TSV массивы записаны как JSON. Пустая ячейка означает, что значения нет.</p>
+<p><a download href="/data/latest/snp_index.tsv.gz">snp_index.tsv.gz</a> · 10 173 649 байт</p>
+<p>SHA-256 <code class="data-hash">31fcd4d1a7230840bbdce1f4bdfb5c241f5d2239a06759658f99a10fbf50d56f</code></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Поля файла snp_index.tsv.gz">
+<table class="list data-fields"><caption class="sr-only">Поля файла snp_index.tsv.gz</caption>
+<thead>
+<tr>
+<th scope="col">Поле</th>
+<th scope="col">Тип</th>
+<th scope="col">Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" data-l="Поле"><code>dna</code></th>
+<td data-l="Тип">string</td>
+<td data-l="Значение">Дерево (y или mt)</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>id</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">ID ветви FTDNA в этом дереве</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>name</code></th>
+<td data-l="Тип">string</td>
+<td data-l="Значение">Имя ветви FTDNA</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>snp</code></th>
+<td data-l="Тип">string</td>
+<td data-l="Значение">Имя варианта в FTDNA</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>ftdna_snp_id</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">ID варианта FTDNA, если источник указал положительное число</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>aliases</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">Другие имена варианта из группы синонимов SNP в YFull</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>tmrca</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Календарный год, когда жил ближайший общий предок. Средняя оценка Discover. Годы до н. э. указаны со знаком минус.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>interval</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">Интервал TMRCA в Discover, от раннего календарного года к позднему</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>yf</code></th>
+<td data-l="Тип">string</td>
+<td data-l="Значение">Однозначно сопоставленная ветвь YFull</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>formed</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Когда ветвь отделилась от родительской по оценке YFull, лет до настоящего времени</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>yf_tmrca</code></th>
+<td data-l="Тип">integer</td>
+<td data-l="Значение">Возраст общего предка по YFull, лет до настоящего времени</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>formed_ci</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">95%-й интервал возраста образования по YFull, лет до настоящего времени, от большего значения к меньшему</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>yf_ci</code></th>
+<td data-l="Тип">array</td>
+<td data-l="Значение">95%-й интервал TMRCA по YFull, лет до настоящего времени, от большего значения к меньшему</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>formed_open</code></th>
+<td data-l="Тип">boolean</td>
+<td data-l="Значение">Если true, возраст по YFull больше числа в formed</td>
+</tr>
+<tr>
+<th scope="row" data-l="Поле"><code>tmrca_open</code></th>
+<td data-l="Тип">boolean</td>
+<td data-l="Значение">Если true, возраст по YFull больше числа в yf_tmrca</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<h2 id="terms" data-old="условия-использования">Условия использования <a class="anchor" href="#terms" aria-label="Ссылка на раздел «Условия использования»">#</a></h2>
+<p>Мы публикуем свою часть набора по лицензии <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. При её использовании сошлитесь на ftdnastat. На исходные данные распространяются условия их авторов. <a href="https://www.familytreedna.com/legal">Условия FamilyTreeDNA и Discover</a> · <a href="https://www.yfull.com/tree/">YFull YTree</a> · <a href="https://www.yfull.com/mtree/">YFull MTree</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+<h2 id="citation" data-old="как-сослаться">Как сослаться <a class="anchor" href="#citation" aria-label="Ссылка на раздел «Как сослаться»">#</a></h2>
+<p>ftdnastat. Деревья Y-ДНК и мтДНК (митохондриальная ДНК). 2026.12.12. https://ftdnastat.github.io/data/</p>
+</div>
+</main>
+<footer class="wrap foot">Данные FamilyTreeDNA, обработка ftdnastat. Y-дерево от 10 декабря 2026, сборка 2026-12-12. <a href="https://ypredictor.github.io/?lang=ru">Предиктор гаплогруппы по STR — ypredictor</a></footer>
+<script>window.ftdYmId=113127384;(function(){var done=false;function load(){if(done)return;done=true;(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");window.ym(113127384,"init",{trackLinks:true,accurateTrackBounce:true})}function arm(){["click","mousedown","mousemove","touchstart","scroll","keydown"].forEach(function(ev){window.addEventListener(ev,load,{passive:true,once:true})});function later(){setTimeout(load,5000)}if(document.readyState==="complete")later();else window.addEventListener("load",later,{once:true})}if(document.prerendering)document.addEventListener("prerenderingchange",arm,{once:true});else arm()})()</script>
+<noscript>
+<div><img class="ym" src="https://mc.yandex.ru/watch/113127384" alt=""></div>
+</noscript>
+</body>
+</html>

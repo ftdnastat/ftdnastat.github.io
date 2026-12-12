@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Y-DNA and mtDNA trees · ftdnastat</title>
+<meta name="description" content="Download the public FamilyTreeDNA branches, Discover and YFull age estimates, and an index of variants by branch.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f4f6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14181d">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" href="/en/feed.xml">
+<link rel="canonical" href="https://ftdnastat.github.io/en/data/">
+<link rel="alternate" hreflang="ru" href="https://ftdnastat.github.io/data/">
+<link rel="alternate" hreflang="en" href="https://ftdnastat.github.io/en/data/">
+<link rel="alternate" hreflang="x-default" href="https://ftdnastat.github.io/en/data/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ftdnastat">
+<meta property="og:title" content="Y-DNA and mtDNA trees">
+<meta property="og:description" content="Download the public FamilyTreeDNA branches, Discover and YFull age estimates, and an index of variants by branch.">
+<meta property="og:url" content="https://ftdnastat.github.io/en/data/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:image" content="https://ftdnastat.github.io/assets/og/open-data-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Y-DNA and mtDNA trees. Branch counts and variant index entries.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Y-DNA and mtDNA trees">
+<meta name="twitter:description" content="Download the public FamilyTreeDNA branches, Discover and YFull age estimates, and an index of variants by branch.">
+<meta name="twitter:image" content="https://ftdnastat.github.io/assets/og/open-data-en.png">
+<script>(function(d){d.documentElement.classList.add("js");function set(t,b,o){t.classList.toggle("open",o);b.setAttribute("aria-expanded",String(o))}d.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".menu-btn");if(b){var t=b.closest(".top");set(t,b,!t.classList.contains("open"))}});d.addEventListener("keydown",function(e){var t=d.querySelector(".top.open");if(e.key==="Escape"&&t&&t.contains(e.target)&&!e.target.closest(".search")){var b=t.querySelector(".menu-btn");set(t,b,false);b.focus()}})})(document)</script>
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/data/*","/assets/*","/search/*","/*.json","/*.xml","/*.png","/*.webmanifest","/*/c/*/ancient/","/*/countries/","/*/culture/","/*/culture/compare/","/*/culture/compare/*","/*/y/","/*/mt/"]}}]},"eagerness":"moderate"}]}</script>
+<script src="/assets/site.js?v=5" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Y-DNA and mtDNA trees","description":"Download the public FamilyTreeDNA branches, Discover and YFull age estimates, and an index of variants by branch.","dateModified":"2026-12-12","creator":{"@type":"Organization","name":"ftdnastat"},"version":"2026.12.12","url":"https://ftdnastat.github.io/en/data/","usageInfo":"https://ftdnastat.github.io/en/data/","isBasedOn":["https://www.familytreedna.com/public/y-dna-haplotree/","https://discover.familytreedna.com/","https://www.yfull.com/tree/"],"distribution":[{"@type":"DataDownload","name":"All Y-DNA branches","contentUrl":"https://ftdnastat.github.io/data/latest/ydna_tree.json.gz","encodingFormat":"application/gzip","contentSize":"7469844 bytes"},{"@type":"DataDownload","name":"All mtDNA branches","contentUrl":"https://ftdnastat.github.io/data/latest/mtdna_tree.json.gz","encodingFormat":"application/gzip","contentSize":"352768 bytes"},{"@type":"DataDownload","name":"Y-DNA and mtDNA variants","contentUrl":"https://ftdnastat.github.io/data/latest/snp_index.tsv.gz","encodingFormat":"application/gzip","contentSize":"10173649 bytes"}]}</script>
+</head>
+<body data-lang="en">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap topin">
+<a class="brand" href="/en/">ftdnastat</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Sections"><a href="/en/y/">Y-DNA</a><a href="/en/mt/">mtDNA</a><a href="/en/clade/">Branches</a><a href="/en/countries/">Countries</a><a href="/en/map/">Map</a><a href="/en/findings/">Findings</a><a href="/en/changes/">Changes</a><a href="/en/ethnic/">Peoples</a><a href="/en/culture/">Ancient DNA</a><a href="/en/compare/">Compare</a><a href="/en/y-snp/">Branch from SNPs</a><a href="/en/mt-fasta/">Branch from FASTA or HVR</a><a href="/en/pairs/">Pairs</a><a href="/en/about/">About</a></nav>
+<form class="search" action="/en/countries/" role="search"><input type="search" id="q" name="q" role="combobox" aria-autocomplete="list" placeholder="Country, region or SNP" aria-label="Country, region or SNP" autocomplete="off" aria-controls="q-out" aria-expanded="false" data-loading="Searching…" data-none="Nothing found" data-all="All countries →" data-clades="Y branches" data-clades-mt="mt branches" data-cultures="Cultures" data-peoples="Peoples" data-samples="sample|samples" data-kits="kit|kits">
+<div id="q-out" class="q-out" role="region" aria-live="polite" aria-label="Search results" hidden></div>
+</form>
+<a class="lang" href="/data/" lang="ru" hreflang="ru" data-lang-switch="ru">Русский</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<div class="head">
+<h1>Y-DNA and mtDNA trees</h1>
+<p>Download the public FamilyTreeDNA branches, Discover and YFull age estimates, and an index of variants by branch.</p>
+</div>
+<div class="prose">
+<p>Build date <time>2026-12-12</time> · <a href="/data/latest/datapackage.json">datapackage.json</a></p>
+<section>
+<h2 id="ydna-tree" data-old="all-y-dna-branches">All Y-DNA branches <a class="anchor" href="#ydna-tree" aria-label="Link to section “All Y-DNA branches”">#</a></h2>
+<p>Each JSON record describes one branch. The parent field links it to its parent.</p>
+<p><a download href="/data/latest/ydna_tree.json.gz">ydna_tree.json.gz</a> · 7,469,844 bytes</p>
+<p>SHA-256 <code class="data-hash">914588c330a53f308f619cd8b39dc99f3a575b2eaaca639cdb483a2d238c8131</code></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Fields in ydna_tree.json.gz">
+<table class="list data-fields"><caption class="sr-only">Fields in ydna_tree.json.gz</caption>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Type</th>
+<th scope="col">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" data-l="Field"><code>id</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">FTDNA branch ID within this tree</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>parent</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">Parent ID, null for a root</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>name</code></th>
+<td data-l="Type">string</td>
+<td data-l="Meaning">FTDNA branch name</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>children</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">Child branch IDs</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>kits</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">Tests on this branch, including HVR tests for mtDNA</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>bigY</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">Big Y tests on this branch</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>countries</code></th>
+<td data-l="Type">object</td>
+<td data-l="Meaning">Test counts by reported country, including unknown origin. For mtDNA, full sequences only.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>snps</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">Named variants on this branch</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>tmrca</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">Calendar year when the most recent common ancestor lived. Discover’s mean estimate, with negative years for BCE.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>interval</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">Discover TMRCA interval, oldest to youngest calendar year</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>yf</code></th>
+<td data-l="Type">string</td>
+<td data-l="Meaning">Unambiguously matched YFull branch</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>formed</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">When the branch split from its parent, in years before present (YFull)</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>yf_tmrca</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">YFull TMRCA in years before present</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>formed_ci</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">YFull 95% formation age interval in years before present, larger value first</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>yf_ci</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">YFull 95% TMRCA interval in years before present, larger value first</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>formed_open</code></th>
+<td data-l="Type">boolean</td>
+<td data-l="Meaning">If true, YFull reports an age greater than formed</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>tmrca_open</code></th>
+<td data-l="Type">boolean</td>
+<td data-l="Meaning">If true, YFull reports an age greater than yf_tmrca</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2 id="mtdna-tree" data-old="all-mtdna-branches">All mtDNA branches <a class="anchor" href="#mtdna-tree" aria-label="Link to section “All mtDNA branches”">#</a></h2>
+<p>Each JSON record describes one branch. The parent field links it to its parent.</p>
+<p><a download href="/data/latest/mtdna_tree.json.gz">mtdna_tree.json.gz</a> · 352,768 bytes</p>
+<p>SHA-256 <code class="data-hash">d7dc3c2647b309f594d5835bb6cd931e7465f8c1baeb4a97712774f0d0801be1</code></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Fields in mtdna_tree.json.gz">
+<table class="list data-fields"><caption class="sr-only">Fields in mtdna_tree.json.gz</caption>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Type</th>
+<th scope="col">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" data-l="Field"><code>id</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">FTDNA branch ID within this tree</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>parent</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">Parent ID, null for a root</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>name</code></th>
+<td data-l="Type">string</td>
+<td data-l="Meaning">FTDNA branch name</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>children</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">Child branch IDs</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>kits</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">Tests on this branch, including HVR tests for mtDNA</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>countries</code></th>
+<td data-l="Type">object</td>
+<td data-l="Meaning">Test counts by reported country, including unknown origin. For mtDNA, full sequences only.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>snps</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">Named variants on this branch</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>tmrca</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">Calendar year when the most recent common ancestor lived. Discover’s mean estimate, with negative years for BCE.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>interval</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">Discover TMRCA interval, oldest to youngest calendar year</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>yf</code></th>
+<td data-l="Type">string</td>
+<td data-l="Meaning">Unambiguously matched YFull branch</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>formed</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">When the branch split from its parent, in years before present (YFull)</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>yf_tmrca</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">YFull TMRCA in years before present</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>formed_ci</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">YFull 95% formation age interval in years before present, larger value first</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>yf_ci</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">YFull 95% TMRCA interval in years before present, larger value first</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>formed_open</code></th>
+<td data-l="Type">boolean</td>
+<td data-l="Meaning">If true, YFull reports an age greater than formed</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>tmrca_open</code></th>
+<td data-l="Type">boolean</td>
+<td data-l="Meaning">If true, YFull reports an age greater than yf_tmrca</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2 id="snp-index" data-old="y-dna-and-mtdna-variants">Y-DNA and mtDNA variants <a class="anchor" href="#snp-index" aria-label="Link to section “Y-DNA and mtDNA variants”">#</a></h2>
+<p>Each TSV row lists a variant on one branch. Age estimates apply to the branch. TSV cells store arrays as JSON. A blank cell means the value is unavailable.</p>
+<p><a download href="/data/latest/snp_index.tsv.gz">snp_index.tsv.gz</a> · 10,173,649 bytes</p>
+<p>SHA-256 <code class="data-hash">31fcd4d1a7230840bbdce1f4bdfb5c241f5d2239a06759658f99a10fbf50d56f</code></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Fields in snp_index.tsv.gz">
+<table class="list data-fields"><caption class="sr-only">Fields in snp_index.tsv.gz</caption>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Type</th>
+<th scope="col">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" data-l="Field"><code>dna</code></th>
+<td data-l="Type">string</td>
+<td data-l="Meaning">Tree (y or mt)</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>id</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">FTDNA branch ID within this tree</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>name</code></th>
+<td data-l="Type">string</td>
+<td data-l="Meaning">FTDNA branch name</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>snp</code></th>
+<td data-l="Type">string</td>
+<td data-l="Meaning">Variant name in FTDNA</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>ftdna_snp_id</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">FTDNA variant ID when positive</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>aliases</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">Other names for this variant in a YFull SNP synonym group</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>tmrca</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">Calendar year when the most recent common ancestor lived. Discover’s mean estimate, with negative years for BCE.</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>interval</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">Discover TMRCA interval, oldest to youngest calendar year</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>yf</code></th>
+<td data-l="Type">string</td>
+<td data-l="Meaning">Unambiguously matched YFull branch</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>formed</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">When the branch split from its parent, in years before present (YFull)</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>yf_tmrca</code></th>
+<td data-l="Type">integer</td>
+<td data-l="Meaning">YFull TMRCA in years before present</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>formed_ci</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">YFull 95% formation age interval in years before present, larger value first</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>yf_ci</code></th>
+<td data-l="Type">array</td>
+<td data-l="Meaning">YFull 95% TMRCA interval in years before present, larger value first</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>formed_open</code></th>
+<td data-l="Type">boolean</td>
+<td data-l="Meaning">If true, YFull reports an age greater than formed</td>
+</tr>
+<tr>
+<th scope="row" data-l="Field"><code>tmrca_open</code></th>
+<td data-l="Type">boolean</td>
+<td data-l="Meaning">If true, YFull reports an age greater than yf_tmrca</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<h2 id="terms" data-old="terms-of-use">Terms of use <a class="anchor" href="#terms" aria-label="Link to section “Terms of use”">#</a></h2>
+<p>We release our contribution under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit ftdnastat when you reuse it. Source data remain subject to their authors’ terms. <a href="https://www.familytreedna.com/legal">FamilyTreeDNA and Discover terms</a> · <a href="https://www.yfull.com/tree/">YFull YTree</a> · <a href="https://www.yfull.com/mtree/">YFull MTree</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+<h2 id="citation" data-old="how-to-cite">How to cite <a class="anchor" href="#citation" aria-label="Link to section “How to cite”">#</a></h2>
+<p>ftdnastat. Y-DNA and mtDNA (mitochondrial DNA) trees. 2026.12.12. https://ftdnastat.github.io/en/data/</p>
+</div>
+</main>
+<footer class="wrap foot">Data by FamilyTreeDNA, processing by ftdnastat. Y tree of 10 December 2026, built 2026-12-12. <a href="https://ypredictor.github.io/?lang=en">STR haplogroup predictor — ypredictor</a></footer>
+<script>window.ftdYmId=113127384;(function(){var done=false;function load(){if(done)return;done=true;(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");window.ym(113127384,"init",{trackLinks:true,accurateTrackBounce:true})}function arm(){["click","mousedown","mousemove","touchstart","scroll","keydown"].forEach(function(ev){window.addEventListener(ev,load,{passive:true,once:true})});function later(){setTimeout(load,5000)}if(document.readyState==="complete")later();else window.addEventListener("load",later,{once:true})}if(document.prerendering)document.addEventListener("prerenderingchange",arm,{once:true});else arm()})()</script>
+<noscript>
+<div><img class="ym" src="https://mc.yandex.ru/watch/113127384" alt=""></div>
+</noscript>
+</body>
+</html>

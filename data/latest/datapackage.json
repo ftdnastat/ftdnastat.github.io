@@ -1,0 +1,64 @@
+{"profile":"data-package","name":"ftdnastat-trees","version":"2026.12.12","created":"2026-12-12T00:00:00Z","contributions":[
+{"contributor":"ftdnastat","scope":"Compilation and documentation","licenses":[
+{"name":"CC-BY-4.0","path":"https://creativecommons.org/licenses/by/4.0/"}
+]}
+],"description":"Public FTDNA branches with Discover and YFull ages. CC BY 4.0 covers the ftdnastat contribution. Source materials retain their own terms.","sources":[
+{"title":"FamilyTreeDNA","path":"https://www.familytreedna.com/public/y-dna-haplotree/","terms":"https://www.familytreedna.com/legal"},
+{"title":"FamilyTreeDNA Discover","path":"https://discover.familytreedna.com/","terms":"https://www.familytreedna.com/legal"},
+{"title":"YFull YTree / MTree","path":"https://www.yfull.com/tree/","terms":"https://creativecommons.org/licenses/by/4.0/"}
+],"snapshots":{"y":{"ftdnaPublished":"2026-12-10T14:22:28.137","ftdnaFileDate":"2026-12-12","discoverFileDate":"2026-12-10","yfull":"2026-12-02","yfullVersion":"14.07.00"},"mt":{"ftdnaFileDate":"2026-12-06","discoverFileDate":"2026-11-28","yfull":"2026-12-02","yfullVersion":"1.02.24218"}},"counts":{"y":{"nodes":112382,"snps":912859,"tmrca":106426,"matched":34529,"formed":33835},"mt":{"nodes":5469,"snps":13236,"tmrca":5130,"matched":5171,"formed":5026}},"resources":[
+{"name":"ydna_tree","path":"ydna_tree.json.gz","description":"All public FTDNA y branches with available Discover and YFull ages.","format":"json","compression":"gzip","bytes":7469844,"hash":"sha256:914588c330a53f308f619cd8b39dc99f3a575b2eaaca639cdb483a2d238c8131","schema":{"fields":[
+{"name":"id","type":"integer","description":"FTDNA branch ID within this tree"},
+{"name":"parent","type":"integer","description":"Parent ID, null for a root"},
+{"name":"name","type":"string","description":"FTDNA branch name"},
+{"name":"children","type":"array","description":"Child branch IDs"},
+{"name":"kits","type":"integer","description":"Tests on this branch, including HVR tests for mtDNA"},
+{"name":"bigY","type":"integer","description":"Big Y tests on this branch"},
+{"name":"countries","type":"object","description":"Test counts by reported country, including unknown origin. For mtDNA, full sequences only."},
+{"name":"snps","type":"array","description":"Named variants on this branch"},
+{"name":"tmrca","type":"integer","description":"Calendar year when the most recent common ancestor lived. Discover’s mean estimate, with negative years for BCE."},
+{"name":"interval","type":"array","description":"Discover TMRCA interval, oldest to youngest calendar year"},
+{"name":"yf","type":"string","description":"Unambiguously matched YFull branch"},
+{"name":"formed","type":"integer","description":"When the branch split from its parent, in years before present (YFull)"},
+{"name":"yf_tmrca","type":"integer","description":"YFull TMRCA in years before present"},
+{"name":"formed_ci","type":"array","description":"YFull 95% formation age interval in years before present, larger value first"},
+{"name":"yf_ci","type":"array","description":"YFull 95% TMRCA interval in years before present, larger value first"},
+{"name":"formed_open","type":"boolean","description":"If true, YFull reports an age greater than formed"},
+{"name":"tmrca_open","type":"boolean","description":"If true, YFull reports an age greater than yf_tmrca"}
+]}},
+{"name":"mtdna_tree","path":"mtdna_tree.json.gz","description":"All public FTDNA mt branches with available Discover and YFull ages.","format":"json","compression":"gzip","bytes":352768,"hash":"sha256:d7dc3c2647b309f594d5835bb6cd931e7465f8c1baeb4a97712774f0d0801be1","schema":{"fields":[
+{"name":"id","type":"integer","description":"FTDNA branch ID within this tree"},
+{"name":"parent","type":"integer","description":"Parent ID, null for a root"},
+{"name":"name","type":"string","description":"FTDNA branch name"},
+{"name":"children","type":"array","description":"Child branch IDs"},
+{"name":"kits","type":"integer","description":"Tests on this branch, including HVR tests for mtDNA"},
+{"name":"countries","type":"object","description":"Test counts by reported country, including unknown origin. For mtDNA, full sequences only."},
+{"name":"snps","type":"array","description":"Named variants on this branch"},
+{"name":"tmrca","type":"integer","description":"Calendar year when the most recent common ancestor lived. Discover’s mean estimate, with negative years for BCE."},
+{"name":"interval","type":"array","description":"Discover TMRCA interval, oldest to youngest calendar year"},
+{"name":"yf","type":"string","description":"Unambiguously matched YFull branch"},
+{"name":"formed","type":"integer","description":"When the branch split from its parent, in years before present (YFull)"},
+{"name":"yf_tmrca","type":"integer","description":"YFull TMRCA in years before present"},
+{"name":"formed_ci","type":"array","description":"YFull 95% formation age interval in years before present, larger value first"},
+{"name":"yf_ci","type":"array","description":"YFull 95% TMRCA interval in years before present, larger value first"},
+{"name":"formed_open","type":"boolean","description":"If true, YFull reports an age greater than formed"},
+{"name":"tmrca_open","type":"boolean","description":"If true, YFull reports an age greater than yf_tmrca"}
+]}},
+{"name":"snp_index","path":"snp_index.tsv.gz","description":"One row per named variant occurrence on a public branch, with branch ages.","format":"tsv","compression":"gzip","bytes":10173649,"hash":"sha256:31fcd4d1a7230840bbdce1f4bdfb5c241f5d2239a06759658f99a10fbf50d56f","dialect":{"delimiter":"\t"},"schema":{"fields":[
+{"name":"dna","type":"string","description":"Tree (y or mt)"},
+{"name":"id","type":"integer","description":"FTDNA branch ID within this tree"},
+{"name":"name","type":"string","description":"FTDNA branch name"},
+{"name":"snp","type":"string","description":"Variant name in FTDNA"},
+{"name":"ftdna_snp_id","type":"integer","description":"FTDNA variant ID when positive"},
+{"name":"aliases","type":"array","description":"Other names for this variant in a YFull SNP synonym group"},
+{"name":"tmrca","type":"integer","description":"Calendar year when the most recent common ancestor lived. Discover’s mean estimate, with negative years for BCE."},
+{"name":"interval","type":"array","description":"Discover TMRCA interval, oldest to youngest calendar year"},
+{"name":"yf","type":"string","description":"Unambiguously matched YFull branch"},
+{"name":"formed","type":"integer","description":"When the branch split from its parent, in years before present (YFull)"},
+{"name":"yf_tmrca","type":"integer","description":"YFull TMRCA in years before present"},
+{"name":"formed_ci","type":"array","description":"YFull 95% formation age interval in years before present, larger value first"},
+{"name":"yf_ci","type":"array","description":"YFull 95% TMRCA interval in years before present, larger value first"},
+{"name":"formed_open","type":"boolean","description":"If true, YFull reports an age greater than formed"},
+{"name":"tmrca_open","type":"boolean","description":"If true, YFull reports an age greater than yf_tmrca"}
+]}}
+]}
