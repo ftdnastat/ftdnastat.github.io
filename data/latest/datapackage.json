@@ -1,0 +1,64 @@
+{"profile":"data-package","name":"ftdnastat-trees","version":"2026.12.19","created":"2026-12-19T00:00:00Z","title":"FTDNAstat Y-DNA and mtDNA trees and variant index","homepage":"https://ftdnastat.github.io/data/","keywords":["Y-DNA","mtDNA","haplogroup","haplotree","SNP","TMRCA","FamilyTreeDNA","YFull","genetic genealogy","phylogenetics","population genetics"],"notes":{"files":"Paths resolve relative to this manifest. Bytes and SHA-256 cover the gzip files. Format, mediatype and encoding describe their contents.","trees":"Each JSON file is an array of branch objects. requiredProperties lists keys present even for zero counts, empty arrays or an empty countries object. Only parent can be null. Missing optional properties have no reported value. children contains integer IDs, snps contains strings and age intervals contain two integers.","links":"IDs are unique within one tree and release. A tree can have several roots. Each has a null parent. Each child links back to its parent in the same file. Check names and ancestry across releases. In the index, join id to ydna_tree for y or mtdna_tree for mt. A variant can occur on many branches or repeat on one branch. Index rows have no guaranteed unique key.","index":"Read the header. Let a TSV parser handle quotes. Then parse aliases as a JSON array of strings and each interval as a JSON array of two integers. Boolean cells contain true or false. A blank means unavailable. Zero is a value.","tests":"For a subtree total, add the kit count for the branch and each of its descendants once. Big Y overlaps kits. Do not add the two or infer one from the other. Country names map to integer counts. Unknown Origin is an explicit category. Totals can differ from kits, even on Y branches. These commercial tests do not measure population frequencies or count distinct people.","dates":"Discover years and intervals retain the source values without rounding or conversion, including zero. Positive years are CE. YFull ages stay in years before present. If an open flag is true, the age exceeds the recorded value. False means YFull included no greater-than sign. An omitted flag gives no information.","matching":"Y matches use branch names and shared SNPs. mt matches use exact names. We exclude conflicts and keep a sole candidate or, among several, the exact name. Otherwise we omit YFull fields. Only Y variants have aliases, from consistent slash-separated groups in YFull, independent of branch matching.","counts":"Per tree, nodes counts branches and snps counts named variant occurrences. Divide tmrca (Discover mean), matched (yf) or formed (YFull formation age) by nodes for branch coverage. Each counts branches with that field, including zero ages and open bounds.","snapshots":"created marks the UTC build day at midnight. ftdnaPublished is the source timestamp as supplied. ftdnaFileDate and discoverFileDate use file modification dates in UTC and build host local time respectively. yfull records the snapshot fetch date and yfullVersion the source version."},"contributions":[
+{"contributor":"ftdnastat","scope":"Compilation and documentation","licenses":[
+{"name":"CC-BY-4.0","path":"https://creativecommons.org/licenses/by/4.0/"}
+]}
+],"description":"Public FamilyTreeDNA trees, variant occurrences, test counts and Discover and YFull age estimates. CC BY 4.0 covers the ftdnastat contribution. Source materials retain their own terms.","sources":[
+{"title":"FamilyTreeDNA","path":"https://www.familytreedna.com/public/y-dna-haplotree/","terms":"https://www.familytreedna.com/legal"},
+{"title":"FamilyTreeDNA Discover","path":"https://discover.familytreedna.com/","terms":"https://www.familytreedna.com/legal"},
+{"title":"YFull YTree / MTree","path":"https://www.yfull.com/tree/","terms":"https://creativecommons.org/licenses/by/4.0/"}
+],"snapshots":{"y":{"ftdnaPublished":"2026-12-17T14:12:43.55","ftdnaFileDate":"2026-12-19","discoverFileDate":"2026-12-17","yfull":"2026-12-16","yfullVersion":"14.08.00"},"mt":{"ftdnaFileDate":"2026-12-13","discoverFileDate":"2026-11-28","yfull":"2026-12-16","yfullVersion":"1.02.24222"}},"counts":{"y":{"nodes":112793,"snps":916017,"tmrca":106860,"matched":34732,"formed":34036},"mt":{"nodes":5469,"snps":13236,"tmrca":5130,"matched":5171,"formed":5026}},"resources":[
+{"name":"ydna_tree","path":"ydna_tree.json.gz","description":"All branches of the public FamilyTreeDNA Y-DNA tree. Includes branch ages where Discover or YFull provides them.","format":"json","compression":"gzip","bytes":7498221,"hash":"sha256:42e3ae851bebef25d52393ec43550ed08c8058928dedcbd510e63e5f59d239f5","encoding":"utf-8","mediatype":"application/json","requiredProperties":["id","parent","name","children","kits","bigY","countries","snps"],"schema":{"fields":[
+{"name":"id","type":"integer","description":"FTDNA branch ID within this tree"},
+{"name":"parent","type":"integer","description":"Parent ID, null for a root"},
+{"name":"name","type":"string","description":"FTDNA branch name"},
+{"name":"children","type":"array","description":"Child branch IDs"},
+{"name":"kits","type":"integer","description":"Tests on this branch, including HVR tests for mtDNA"},
+{"name":"bigY","type":"integer","description":"Big Y tests on this branch"},
+{"name":"countries","type":"object","description":"Test counts by reported country, including unknown origin. For mtDNA, full sequences only."},
+{"name":"snps","type":"array","description":"Named variants on this branch"},
+{"name":"tmrca","type":"integer","description":"Calendar year when the most recent common ancestor lived. Discover’s mean estimate, with negative years for BCE."},
+{"name":"interval","type":"array","description":"Discover TMRCA interval, oldest to youngest calendar year"},
+{"name":"yf","type":"string","description":"Unambiguously matched YFull branch"},
+{"name":"formed","type":"integer","description":"When the branch split from its parent, in years before present (YFull)"},
+{"name":"yf_tmrca","type":"integer","description":"YFull TMRCA in years before present"},
+{"name":"formed_ci","type":"array","description":"YFull 95% formation age interval in years before present, larger value first"},
+{"name":"yf_ci","type":"array","description":"YFull 95% TMRCA interval in years before present, larger value first"},
+{"name":"formed_open","type":"boolean","description":"If true, YFull reports an age greater than formed"},
+{"name":"tmrca_open","type":"boolean","description":"If true, YFull reports an age greater than yf_tmrca"}
+]}},
+{"name":"mtdna_tree","path":"mtdna_tree.json.gz","description":"All branches of the public FamilyTreeDNA mtDNA tree. Includes branch ages where Discover or YFull provides them.","format":"json","compression":"gzip","bytes":352846,"hash":"sha256:45ab035552be6ec34c3c5b1742c223f1071c51844ae5831d7d61023dfdad5c27","encoding":"utf-8","mediatype":"application/json","requiredProperties":["id","parent","name","children","kits","countries","snps"],"schema":{"fields":[
+{"name":"id","type":"integer","description":"FTDNA branch ID within this tree"},
+{"name":"parent","type":"integer","description":"Parent ID, null for a root"},
+{"name":"name","type":"string","description":"FTDNA branch name"},
+{"name":"children","type":"array","description":"Child branch IDs"},
+{"name":"kits","type":"integer","description":"Tests on this branch, including HVR tests for mtDNA"},
+{"name":"countries","type":"object","description":"Test counts by reported country, including unknown origin. For mtDNA, full sequences only."},
+{"name":"snps","type":"array","description":"Named variants on this branch"},
+{"name":"tmrca","type":"integer","description":"Calendar year when the most recent common ancestor lived. Discover’s mean estimate, with negative years for BCE."},
+{"name":"interval","type":"array","description":"Discover TMRCA interval, oldest to youngest calendar year"},
+{"name":"yf","type":"string","description":"Unambiguously matched YFull branch"},
+{"name":"formed","type":"integer","description":"When the branch split from its parent, in years before present (YFull)"},
+{"name":"yf_tmrca","type":"integer","description":"YFull TMRCA in years before present"},
+{"name":"formed_ci","type":"array","description":"YFull 95% formation age interval in years before present, larger value first"},
+{"name":"yf_ci","type":"array","description":"YFull 95% TMRCA interval in years before present, larger value first"},
+{"name":"formed_open","type":"boolean","description":"If true, YFull reports an age greater than formed"},
+{"name":"tmrca_open","type":"boolean","description":"If true, YFull reports an age greater than yf_tmrca"}
+]}},
+{"name":"snp_index","path":"snp_index.tsv.gz","description":"One row per named variant occurrence on a public branch, with branch ages.","format":"tsv","compression":"gzip","bytes":10212735,"hash":"sha256:880a9e506fb53947dc108ae52ee91b9d44568cf9fe7f35e5fafdd101eac7cac9","encoding":"utf-8","mediatype":"text/tab-separated-values","dialect":{"delimiter":"\t","header":true,"quoteChar":"\"","doubleQuote":true,"lineTerminator":"\n"},"schema":{"missingValues":[""],"fields":[
+{"name":"dna","type":"string","description":"Tree (y or mt)","constraints":{"required":true,"enum":["y","mt"]}},
+{"name":"id","type":"integer","description":"FTDNA branch ID within this tree","constraints":{"required":true}},
+{"name":"name","type":"string","description":"FTDNA branch name","constraints":{"required":true}},
+{"name":"snp","type":"string","description":"Variant name in FTDNA","constraints":{"required":true}},
+{"name":"ftdna_snp_id","type":"integer","description":"FTDNA variant ID when positive"},
+{"name":"aliases","type":"array","description":"Other names for this variant in a YFull SNP synonym group"},
+{"name":"tmrca","type":"integer","description":"Calendar year when the most recent common ancestor lived. Discover’s mean estimate, with negative years for BCE."},
+{"name":"interval","type":"array","description":"Discover TMRCA interval, oldest to youngest calendar year"},
+{"name":"yf","type":"string","description":"Unambiguously matched YFull branch"},
+{"name":"formed","type":"integer","description":"When the branch split from its parent, in years before present (YFull)"},
+{"name":"yf_tmrca","type":"integer","description":"YFull TMRCA in years before present"},
+{"name":"formed_ci","type":"array","description":"YFull 95% formation age interval in years before present, larger value first"},
+{"name":"yf_ci","type":"array","description":"YFull 95% TMRCA interval in years before present, larger value first"},
+{"name":"formed_open","type":"boolean","description":"If true, YFull reports an age greater than formed"},
+{"name":"tmrca_open","type":"boolean","description":"If true, YFull reports an age greater than yf_tmrca"}
+]}}
+]}
