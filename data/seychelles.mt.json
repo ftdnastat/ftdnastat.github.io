@@ -1,0 +1,16 @@
+{"revision":"8d3d85937eef","date":"2026-12-30","name":"Seychelles","slug":"seychelles","n":1,"l1":[
+{"k":"L","v":1}
+],"l2":[
+{"k":"L1c","v":1}
+],"tree":[
+{"id":4577,"name":"L1c2a1","label":"L1c2a1","shown":"L1c2a1","age":{"mean":-21388,"oldest":-24073,"youngest":-18847},"n":1,"depth":0}
+],"cum":[
+[551,1],
+[552,1],
+[562,1],
+[563,1],
+[575,1],
+[576,1]
+],"cumN":1058,"terminal":[
+["L1c2a1",1]
+]}

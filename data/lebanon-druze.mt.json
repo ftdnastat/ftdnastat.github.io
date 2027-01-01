@@ -1,0 +1,14 @@
+{"revision":"8d3d85937eef","date":"2026-12-30","name":"Lebanon (Druze)","slug":"lebanon-druze","n":1,"l1":[
+{"k":"K","v":1}
+],"l2":[
+{"k":"K1a","v":1}
+],"tree":[
+{"id":9695,"name":"K1a17a","label":"K1a17a","shown":"K1a17a","age":{"mean":-8289,"oldest":-9145,"youngest":-7466},"n":1,"depth":0}
+],"cum":[
+[482,1],
+[483,1],
+[484,1],
+[496,1]
+],"cumN":1058,"terminal":[
+["K1a17a",1]
+]}

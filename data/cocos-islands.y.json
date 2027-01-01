@@ -1,0 +1,16 @@
+{"revision":"8d3d85937eef","date":"2026-12-18","name":"Cocos Islands","slug":"cocos-islands","n":1,"l1":[
+{"k":"J","v":1}
+],"l2":[
+{"k":"J-L25*","v":1}
+],"tree":[
+{"id":1708,"name":"J-L25","label":"J2a-L25","shown":"J2a-L25","age":{"mean":-6738,"oldest":-8005,"youngest":-5632},"n":1,"depth":0}
+],"cum":[
+[65,1],
+[66,1],
+[72,1],
+[77,1],
+[78,1],
+[79,1]
+],"cumN":176,"terminal":[
+["J-FTE57549",1]
+]}

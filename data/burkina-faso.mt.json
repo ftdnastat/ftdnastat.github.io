@@ -1,0 +1,18 @@
+{"revision":"8d3d85937eef","date":"2026-12-30","name":"Burkina Faso","slug":"burkina-faso","n":1,"l1":[
+{"k":"L","v":1}
+],"l2":[
+{"k":"L2a","v":1}
+],"tree":[
+{"id":4636,"name":"L2a1a3","label":"L2a1a3","shown":"L2a1a3","age":null,"n":1,"depth":0}
+],"cum":[
+[551,1],
+[581,1],
+[582,1],
+[583,1],
+[584,1],
+[585,1],
+[600,1],
+[603,1]
+],"cumN":1058,"terminal":[
+["L2a1a3",1]
+]}

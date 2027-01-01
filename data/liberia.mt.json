@@ -1,0 +1,14 @@
+{"revision":"8d3d85937eef","date":"2026-12-30","name":"Liberia","slug":"liberia","n":1,"l1":[
+{"k":"L","v":1}
+],"l2":[
+{"k":"L2e","v":1}
+],"tree":[
+{"id":4752,"name":"L2e","label":"L2e","shown":"L2e","age":{"mean":-34061,"oldest":-40056,"youngest":-28521},"n":1,"depth":0}
+],"cum":[
+[551,1],
+[581,1],
+[582,1],
+[616,1]
+],"cumN":1058,"terminal":[
+["L2e",1]
+]}

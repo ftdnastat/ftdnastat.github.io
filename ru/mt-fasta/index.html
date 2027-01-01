@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Ветка мтДНК по FASTA или мутациям HVR1 и HVR2 · ftdnastat</title>
+<meta name="description" content="Вставьте FASTA полной мтДНК, файл или список мутаций HVR из FTDNA: сайт найдёт ветку дерева Mitotree с наибольшим числом общих мутаций и покажет, каких не…">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f4f6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14181d">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" href="/ru/feed.xml">
+<link rel="canonical" href="https://ftdnastat.github.io/ru/mt-fasta/">
+<link rel="alternate" hreflang="en" href="https://ftdnastat.github.io/en/mt-fasta/">
+<link rel="alternate" hreflang="ru" href="https://ftdnastat.github.io/ru/mt-fasta/">
+<link rel="alternate" hreflang="x-default" href="https://ftdnastat.github.io/en/mt-fasta/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ftdnastat">
+<meta property="og:title" content="Ветка мтДНК по FASTA или мутациям HVR1 и HVR2">
+<meta property="og:description" content="Вставьте FASTA полной мтДНК, файл или список мутаций HVR из FTDNA: сайт найдёт ветку дерева Mitotree с наибольшим числом общих мутаций и покажет, каких не…">
+<meta property="og:url" content="https://ftdnastat.github.io/ru/mt-fasta/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://ftdnastat.github.io/assets/og/mt-fasta-ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ветка мтДНК по FASTA или мутациям HVR1 и HVR2: что вставить и какая выйдет ветка">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ветка мтДНК по FASTA или мутациям HVR1 и HVR2">
+<meta name="twitter:description" content="Вставьте FASTA полной мтДНК, файл или список мутаций HVR из FTDNA: сайт найдёт ветку дерева Mitotree с наибольшим числом общих мутаций и покажет, каких не…">
+<meta name="twitter:image" content="https://ftdnastat.github.io/assets/og/mt-fasta-ru.png">
+<script>(d=>{d.documentElement.classList.add("js");const flip=b=>b.setAttribute("aria-expanded",b.closest(".top").classList.toggle("open"));d.addEventListener("click",e=>{let b=e.target.closest?.(".menu-btn");if(b)flip(b)});d.addEventListener("keydown",e=>{if(e.key!="Escape"||e.target.closest?.(".search"))return;let b=e.target.closest?.(".top.open")?.querySelector(".menu-btn");if(b){flip(b);b.focus()}})})(document)</script>
+<link rel="stylesheet" href="/assets/site.css?v=13">
+<script src="/assets/site.js?v=13" defer></script>
+<script src="/assets/mt-fasta-core.js?v=3" defer></script>
+<script src="/assets/mt-fasta.js?v=3" defer></script>
+</head>
+<body data-lang="ru">
+<a class="skip" href="#main">К содержимому</a>
+<header class="top">
+<div class="wrap topin">
+<a class="brand" href="/ru/">ftdnastat</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Меню</button>
+<nav class="nav" id="nav" aria-label="Разделы"><a href="/ru/y/">Y-ДНК</a><a href="/ru/mt/">мтДНК</a><a href="/ru/clade/">Ветки</a><a href="/ru/countries/">Страны</a><a href="/ru/map/">Карта</a><a href="/ru/findings/">Находки</a><a href="/ru/changes/">Динамика</a><a href="/ru/ethnic/">Народы</a><a href="/ru/culture/">Палео</a><a href="/ru/compare/">Сравнение</a><a href="/ru/y-snp/">Ветка по SNP</a><a href="/ru/mt-fasta/" aria-current="page">Ветка по FASTA и HVR</a><a href="/ru/pairs/">Пары</a><a href="/ru/about/">О данных</a></nav>
+<form class="search" action="/ru/countries/" role="search"><input type="search" id="q" name="q" role="combobox" aria-autocomplete="list" placeholder="Страна, регион или SNP" aria-label="Страна, регион или SNP" autocomplete="off" aria-controls="q-out" aria-expanded="false">
+<div id="q-out" class="q-out" role="region" aria-live="polite" aria-label="Результаты поиска" hidden></div>
+</form>
+<a class="lang" href="/en/mt-fasta/" lang="en" hreflang="en" data-lang-switch="en">English</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<div class="head">
+<h1>Ветка мтДНК по FASTA или мутациям HVR1 и HVR2</h1>
+<p>Вставьте последовательность полной мтДНК (митохондриальная ДНК) в формате FASTA или выберите файл. Подойдёт и список мутаций, как его печатает FTDNA: «A16129G, T16187C, 315.1C», даже если в нём только HVR1 и HVR2. Сайт сравнит данные с деревом Mitotree версии 2026.11.16 (Beta Release 14). По короткому списку иногда удаётся определить только общую ветку.</p>
+</div>
+<div id="mf" class="mf"><label for="mf-text">Последовательность FASTA или список мутаций</label>
+<p class="dim small" id="mf-privacy">Сравнение идёт в браузере. Сайт не отправляет и не сохраняет текст или файл.</p>
+<textarea aria-describedby="mf-privacy" autocorrect="off" autocapitalize="off" id="mf-text" rows="6" spellcheck="false" autocomplete="off" placeholder="&gt;образец
+GATCACAGGTCTATCACCCTATTAACCACTCACGGG…"></textarea>
+<p class="mf-file"><label for="mf-file">или файл:</label> <input type="file" id="mf-file" accept=".fasta,.fa,.fas,.fna,.txt,text/plain"></p>
+<div id="mf-out" class="mf-out" aria-live="polite"></div>
+</div>
+<script type="application/json" id="mf-data">{"lang":"ru","i18n":{"mfHvrWithExtra":"По {regions} и отдельным позициям вне этих участков видно ветку не глубже","mfOutside":"Отдельные варианты вне HVR · {n}","mfReference":"Если позиция входит в проверяемый участок, но её нет в списке, берём значение из {ref}.","mfVariants":"Распознано вариантов — {n}","mfFromInput":"Совпадений по указанным позициям — {n}","mfFromRef":"Совпадений по значениям из {ref} — {n}","mfByLength":"Совпадений по длине участка — {n}","mfByLengthLead":"Для вставок и удалений сверяем, как изменилась длина участка. Одно и то же изменение в повторах можно записать в соседних позициях.","mfIgnoredSites":"Не учитываем нестабильные позиции · {n}","mfDuplicates":"Повторы учтены один раз. Лишних записей — {n}.","mfInvalid":"Не удалось распознать — {n}","mfConflict":"У одной позиции разные значения. Проверьте записи.","mfBack":"Знак ! отмечает обратную мутацию. Для каждой позиции учитываем только последнее изменение на пути к ветке.","mfHvrNone":"По этим участкам HVR не удалось выделить более узкую ветку.","formsSamples":["образец","образца","образцов"],"formsBases":["нуклеотид","нуклеотида","нуклеотидов"],"mfLoading":"Загружаем дерево…","mfNoData":"Дерево не загрузилось. Обновите страницу.","mfNotFasta":"Не вижу ни последовательности, ни списка мутаций. FASTA начинается со строки с «>», дальше идут буквы A, C, G, T. Список выглядит так: «A16129G, T16187C».","mfPartial":"В последовательности {n}, а в полной мтДНК около 16 570 нуклеотидов.","mfNoAlign":"Последовательность не выровнялась по rCRS. Проверьте, что это мтДНК.","mfBest":"Ваша ветка","mfScore":"Признаки ветки · совпало {hits}, не совпало {miss}","mfPage":"Ветка на сайте","mfPageUp":"Ближайший предок на сайте: {name}","mfDiscover":"FTDNA Discover","mfYfull":"YFull","mfMitoName":"В Mitotree: {name}","mfMissing":"Несовпавшие признаки ветки","mfExtras":"Мутации, которых нет у ветки","mfExtrasLead":"На пути к ветке их нет. Это частные мутации вашей линии, будущие подветки или ошибки чтения.","mfAlt":"Другие близкие ветки","mfPath":"Путь от корня","mfPathLead":"✓ — мутация есть, ✗ — её нет, ? — позиция не прочиталась. Серым — нестабильные позиции и мутации, которые ниже по пути перекрыла другая.","mfRead":"«{name}», отличий от rCRS: {mm}","mfHvrBest":"По {regions} видно ветку не глубже","mfAnd":"и","mfHvrLead":"Эти ветки можно различить по другим позициям. Проверьте их по полной последовательности мтДНК.","mfHvrAlt":"Подходят лучше всего","mfList":"разных вариантов в списке — {n}"}}</script>
+</main>
+<footer class="wrap foot">Данные FamilyTreeDNA, обработка ftdnastat. Y-дерево от 18 декабря 2026, сборка 2027-01-01. <a href="https://ypredictor.github.io/?lang=ru">Предиктор гаплогруппы по STR — ypredictor</a></footer>
+
+</body>
+</html>

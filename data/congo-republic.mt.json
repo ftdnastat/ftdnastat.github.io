@@ -1,0 +1,17 @@
+{"revision":"8d3d85937eef","date":"2026-12-30","name":"Congo, Republic of the","slug":"congo-republic","n":1,"l1":[
+{"k":"L","v":1}
+],"l2":[
+{"k":"L1c","v":1}
+],"tree":[
+{"id":4554,"name":"L1c1a1","label":"L1c1a1","shown":"L1c1a1","age":{"mean":-38628,"oldest":-44431,"youngest":-33208},"n":1,"depth":0}
+],"cum":[
+[551,1],
+[552,1],
+[562,1],
+[563,1],
+[564,1],
+[565,1],
+[566,1]
+],"cumN":1058,"terminal":[
+["L1c1a1",1]
+]}

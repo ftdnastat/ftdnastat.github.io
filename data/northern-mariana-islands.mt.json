@@ -1,0 +1,23 @@
+{"revision":"8d3d85937eef","date":"2026-12-30","name":"Northern Mariana Islands","slug":"northern-mariana-islands","n":2,"l1":[
+{"k":"E","v":1},
+{"k":"B","v":1}
+],"l2":[
+{"k":"E1a","v":1},
+{"k":"B4a","v":1}
+],"tree":[
+{"id":5538,"name":"E1a1b","label":"E1a1b","shown":"E1a1b","age":{"mean":-3725,"oldest":-4427,"youngest":-3062},"n":1,"depth":0},
+{"id":8689,"name":"B4a1a1","label":"B4a1a1","shown":"B4a1a1","age":{"mean":-2568,"oldest":-2922,"youngest":-2226},"n":1,"depth":0}
+],"cum":[
+[36,1],
+[37,1],
+[38,1],
+[39,1],
+[40,1],
+[41,1],
+[171,1],
+[172,1],
+[175,1]
+],"cumN":1058,"terminal":[
+["B4a1a1",1],
+["E1a1b",1]
+]}

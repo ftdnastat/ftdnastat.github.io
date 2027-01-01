@@ -1,0 +1,18 @@
+{"revision":"8d3d85937eef","date":"2026-12-18","name":"Wallis and Futuna","slug":"wallis-and-futuna","n":1,"l1":[
+{"k":"R","v":1}
+],"l2":[
+{"k":"R-Z304*","v":1}
+],"tree":[
+{"id":2513,"name":"R-Z304","label":"R1b-Z304","shown":"R1b-Z304","age":{"mean":-2157,"oldest":-2771,"youngest":-1622},"n":1,"depth":0}
+],"cum":[
+[120,1],
+[136,1],
+[137,1],
+[138,1],
+[153,1],
+[156,1],
+[157,1],
+[158,1]
+],"cumN":176,"terminal":[
+["R-S18823",1]
+]}

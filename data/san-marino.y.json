@@ -1,0 +1,16 @@
+{"revision":"8d3d85937eef","date":"2026-12-18","name":"San Marino","slug":"san-marino","n":1,"l1":[
+{"k":"J","v":1}
+],"l2":[
+{"k":"J-Z1296","v":1}
+],"tree":[
+{"id":10118,"name":"J-Z600","label":"J2b-Z600","shown":"J2b-Z600","age":{"mean":-3297,"oldest":-4092,"youngest":-2605},"n":1,"depth":0}
+],"cum":[
+[65,1],
+[66,1],
+[67,1],
+[69,1],
+[70,1],
+[71,1]
+],"cumN":176,"terminal":[
+["J-PH3120",1]
+]}

@@ -1,0 +1,15 @@
+{"revision":"8d3d85937eef","date":"2026-12-30","name":"Djibouti","slug":"djibouti","n":1,"l1":[
+{"k":"R","v":1}
+],"l2":[
+{"k":"R0a","v":1}
+],"tree":[
+{"id":6846,"name":"R0a2","label":"R0a2","shown":"R0a2","age":{"mean":-10394,"oldest":-11466,"youngest":-9365},"n":1,"depth":0}
+],"cum":[
+[775,1],
+[776,1],
+[777,1],
+[778,1],
+[779,1]
+],"cumN":1058,"terminal":[
+["R0a2",1]
+]}

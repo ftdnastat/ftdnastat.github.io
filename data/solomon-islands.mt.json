@@ -1,0 +1,22 @@
+{"revision":"8d3d85937eef","date":"2026-12-30","name":"Solomon Islands","slug":"solomon-islands","n":2,"l1":[
+{"k":"Q","v":1},
+{"k":"B","v":1}
+],"l2":[
+{"k":"Q2a","v":1},
+{"k":"B4a","v":1}
+],"tree":[
+{"id":5807,"name":"Q2a4","label":"Q2a4","shown":"Q2a4","age":{"mean":-9792,"oldest":-11775,"youngest":-7962},"n":1,"depth":0},
+{"id":8689,"name":"B4a1a1","label":"B4a1a1","shown":"B4a1a1","age":{"mean":-2568,"oldest":-2922,"youngest":-2226},"n":1,"depth":0}
+],"cum":[
+[36,1],
+[37,1],
+[38,1],
+[39,1],
+[40,1],
+[41,1],
+[771,1],
+[774,1]
+],"cumN":1058,"terminal":[
+["B4a1a1",1],
+["Q2a4",1]
+]}

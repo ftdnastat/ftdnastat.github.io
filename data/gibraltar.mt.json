@@ -1,0 +1,14 @@
+{"revision":"8d3d85937eef","date":"2026-12-30","name":"Gibraltar","slug":"gibraltar","n":1,"l1":[
+{"k":"I","v":1}
+],"l2":[
+{"k":"I5a","v":1}
+],"tree":[
+{"id":6383,"name":"I5a1b","label":"I5a1b","shown":"I5a1b","age":{"mean":-3928,"oldest":-5357,"youngest":-2651},"n":1,"depth":0}
+],"cum":[
+[404,1],
+[419,1],
+[420,1],
+[421,1]
+],"cumN":1058,"terminal":[
+["I5a1b",1]
+]}
